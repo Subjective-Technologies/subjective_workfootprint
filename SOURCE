@@ -1,0 +1,12 @@
+source_repo: Subjective-Technologies/worktwins_app
+source_path: pipeline/workfootprint
+source_commit: 704fabecfaae472d75520e09d1d2bbb6b26fae47
+source_uncommitted_changes: 0
+sha256:
+  __init__.py: 3f02d82eea56703db21f7d9e36e5e8826ef80d597a3d7b69a7291e0f2e38fe6c
+  __main__.py: 910ce11b1b7ee697e4de5b46288591e8b3237266e2933a9482c2a2dc2a8080c1
+  generator.py: 33a06ef98a196898cb06eeb5cf9a3f18b10d8e2ec0a1cb1a87e1702b83c8f3c2
+  _threads.py: 4ea476fd7019ce8e72357d9a591fa000179552d0f53f6015db0731334bea2054
+  _text.py: abfbe3b6c217a988f401d5b2fba3a6c01d62c5721c90ea5450ae55595c175ddd
+  _runtime.py: 095700cbbc5235ac5aa0abc45e56f16d1669edfc1e260160e95642f5c06e1495
+  models.json: 24356b0585e8e5cf0c6afd297dd996131a423d3e11a255bac4d5b40848712dad

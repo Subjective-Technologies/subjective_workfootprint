@@ -1,0 +1,23 @@
+{
+  "schema_version": "worktwins.workfootprint.models.v1",
+  "qwen": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": null,
+    "revision_note": "Resolved from the local Hugging Face cache refs/main; the pipeline's worktwins_workepisode_qwen node uses the same model and cache.",
+    "license": "apache-2.0",
+    "approx_size_mb": 3100
+  },
+  "embedding": {
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions": 384,
+    "pooling": "mean",
+    "normalization": "l2",
+    "max_tokens": 256,
+    "prefix": "",
+    "license": "apache-2.0",
+    "languages": "english",
+    "approx_size_mb": 91,
+    "files": ["config.json", "tokenizer.json", "tokenizer_config.json", "vocab.txt", "special_tokens_map.json", "model.safetensors"]
+  }
+}
